@@ -3,7 +3,7 @@
 - [ifstream 을 활용한 파일입출력][ifstream]
 - [C++ 에서 문자열 슬라이싱][slice_string_in_cpp]
 # JAVA
-
+- [알고리즘(JAVA)](https://github.com/fora22/CodingTest/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-(JAVA))
 # 이것이 취업을 위한 코딩테스트다
 - [이것이 취업을 위한 코딩 테스트다 정보][codingtest_for_hire]
 
