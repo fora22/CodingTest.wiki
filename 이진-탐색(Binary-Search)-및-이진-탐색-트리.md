@@ -20,7 +20,6 @@
 - 13>8 이므로 더 작은 숫자가 있는 왼쪽으로 진행.
 - 3rd:7과 13의 가운데에 있는 8을 선택.
 - 8=8 이고 배열은 5번째이므로 답은 5이다.
-- [출처](https://librewiki.net/wiki/%EC%8B%9C%EB%A6%AC%EC%A6%88:%EC%88%98%ED%95%99%EC%9D%B8%EB%93%AF_%EA%B3%BC%ED%95%99%EC%95%84%EB%8B%8C_%EA%B3%B5%ED%95%99%EA%B0%99%EC%9D%80_%EC%BB%B4%ED%93%A8%ED%84%B0%EA%B3%BC%ED%95%99/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98_%EA%B8%B0%EC%B4%88)
 
 ## 이진 탐색의 시간 복잡도
 - 단계마다 탐색 범위를 2로 나누는 것과 동일하므로 연산 횟수는 log₂𝑁에 비례한다
@@ -87,5 +86,6 @@ int BinarySearch(vector<int> inputArray, const int arraySize, const int findData
 이진 탐색 트리는 이진트리와 완전히 같게 배치되면 **𝑂(log2 𝑁)** 이지만, 최악의 경우 **O(N)** 의 시간 복잡도를 가진다.
 
 # Reference
+- [시리즈:수학인듯 과학아닌 공학같은 컴퓨터과학/알고리즘 기초](https://librewiki.net/wiki/%EC%8B%9C%EB%A6%AC%EC%A6%88:%EC%88%98%ED%95%99%EC%9D%B8%EB%93%AF_%EA%B3%BC%ED%95%99%EC%95%84%EB%8B%8C_%EA%B3%B5%ED%95%99%EA%B0%99%EC%9D%80_%EC%BB%B4%ED%93%A8%ED%84%B0%EA%B3%BC%ED%95%99/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98_%EA%B8%B0%EC%B4%88)
 - [[이것이 코딩 테스트다 with Python] 26강 이진 탐색 개요](https://freedeveloper.tistory.com/380?category=888096)
 - [<이진 탐색트리> 탐색, 삽입, 삭제 알고리즘 및 시간복잡도 분석](https://mattlee.tistory.com/30)
