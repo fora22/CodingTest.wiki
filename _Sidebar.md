@@ -9,6 +9,8 @@
 
 # 알고리즘(Algorithm)
 - [이진 탐색(Binary Search) 및 이진 탐색 트리][binary_search_and_binary_search_tree]
+## 정렬(Sort)
+- [선택 정렬(Selection Sort)][selection_sort]
 
 # CodingTest
 - [Home][home]
@@ -20,3 +22,4 @@
 [codingtest_for_hire]: https://github.com/fora22/CodingTest/wiki/%EC%9D%B4%EA%B2%83%EC%9D%B4-%EC%B7%A8%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%BD%94%EB%94%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8B%A4-%EC%A0%95%EB%B3%B4
 [slice_string_in_cpp]: https://github.com/fora22/CodingTest/wiki/Cpp-%EC%97%90%EC%84%9C-%EB%AC%B8%EC%9E%90%EC%97%B4-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8B%B1
 [binary_search_and_binary_search_tree]: https://github.com/fora22/CodingTest/wiki/%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89(Binary-Search)-%EB%B0%8F-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89-%ED%8A%B8%EB%A6%AC
+[selection_sort]: https://github.com/fora22/CodingTest/wiki/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC(Selection-Sort)
