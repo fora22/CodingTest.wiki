@@ -8,6 +8,7 @@
 - [이것이 취업을 위한 코딩 테스트다 정보][codingtest_for_hire]
 
 # 알고리즘(Algorithm)
+## 탐색(Search)
 - [이진 탐색(Binary Search) 및 이진 탐색 트리][binary_search_and_binary_search_tree]
 ## 정렬(Sort)
 - [선택 정렬(Selection Sort)][selection_sort]
