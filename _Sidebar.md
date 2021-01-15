@@ -2,6 +2,7 @@
 - [C & CPP 난수 생성][cpp_make_random_number]
 - [ifstream 을 활용한 파일입출력][ifstream]
 - [C++ 에서 문자열 슬라이싱][slice_string_in_cpp]
+- [C 에서의 문자열 슬라이싱][slice_string_in_c]
 # JAVA
 - [알고리즘(JAVA)](https://github.com/fora22/CodingTest/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-(JAVA))
 # 이것이 취업을 위한 코딩테스트다
@@ -24,6 +25,7 @@
 [ifstream]: https://github.com/fora22/CodingTest/wiki/ifstream-%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5
 [codingtest_for_hire]: https://github.com/fora22/CodingTest/wiki/%EC%9D%B4%EA%B2%83%EC%9D%B4-%EC%B7%A8%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%BD%94%EB%94%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8B%A4-%EC%A0%95%EB%B3%B4
 [slice_string_in_cpp]: https://github.com/fora22/CodingTest/wiki/Cpp-%EC%97%90%EC%84%9C-%EB%AC%B8%EC%9E%90%EC%97%B4-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8B%B1
+[slice_string_in_c]: https://github.com/fora22/CodingTest/wiki/C-%EC%97%90%EC%84%9C%EC%9D%98-%EB%AC%B8%EC%9E%90%EC%97%B4-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8B%B1
 [binary_search_and_binary_search_tree]: https://github.com/fora22/CodingTest/wiki/%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89(Binary-Search)-%EB%B0%8F-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89-%ED%8A%B8%EB%A6%AC
 [selection_sort]: https://github.com/fora22/CodingTest/wiki/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC(Selection-Sort)
 [insertion_sort]: https://github.com/fora22/CodingTest/wiki/%EC%82%BD%EC%9E%85-%EC%A0%95%EB%A0%AC(Insertion-Sort)
