@@ -12,6 +12,7 @@
 ## 정렬(Sort)
 - [선택 정렬(Selection Sort)][selection_sort]
 - [삽입 정렬(Insertion Sort)][insertion_sort]
+- [퀵 정렬(Quick Sort)][quick_sort]
 # CodingTest
 - [Home][home]
 
@@ -24,3 +25,4 @@
 [binary_search_and_binary_search_tree]: https://github.com/fora22/CodingTest/wiki/%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89(Binary-Search)-%EB%B0%8F-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89-%ED%8A%B8%EB%A6%AC
 [selection_sort]: https://github.com/fora22/CodingTest/wiki/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC(Selection-Sort)
 [insertion_sort]: https://github.com/fora22/CodingTest/wiki/%EC%82%BD%EC%9E%85-%EC%A0%95%EB%A0%AC(Insertion-Sort)
+[quick_sort]: https://github.com/fora22/CodingTest/wiki/%ED%80%B5-%EC%A0%95%EB%A0%AC(Quick-Sort)
