@@ -14,6 +14,7 @@
 - [선택 정렬(Selection Sort)][selection_sort]
 - [삽입 정렬(Insertion Sort)][insertion_sort]
 - [퀵 정렬(Quick Sort)][quick_sort]
+- [계수 정렬(Count Sort)][count_sort]
 # CodingTest
 - [Home][home]
 
@@ -27,3 +28,4 @@
 [selection_sort]: https://github.com/fora22/CodingTest/wiki/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC(Selection-Sort)
 [insertion_sort]: https://github.com/fora22/CodingTest/wiki/%EC%82%BD%EC%9E%85-%EC%A0%95%EB%A0%AC(Insertion-Sort)
 [quick_sort]: https://github.com/fora22/CodingTest/wiki/%ED%80%B5-%EC%A0%95%EB%A0%AC(Quick-Sort)
+[count_sort]: https://github.com/fora22/CodingTest/wiki/%EA%B3%84%EC%88%98-%EC%A0%95%EB%A0%AC(Count-Sort)
