@@ -1,4 +1,4 @@
-# C++
+# C & C++
 - [C & CPP 난수 생성][cpp_make_random_number]
 - [ifstream 을 활용한 파일입출력][ifstream]
 - [C++ 에서 문자열 슬라이싱][slice_string_in_cpp]
