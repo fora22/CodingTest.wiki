@@ -3,6 +3,7 @@
 - [ifstream 을 활용한 파일입출력][ifstream]
 - [C++ 에서 문자열 슬라이싱][slice_string_in_cpp]
 - [C 에서의 문자열 슬라이싱][slice_string_in_c]
+- [C++에서 최솟값, 최댓값 구하기][get_min_max_in_cpp]
 # JAVA
 - [알고리즘(JAVA)](https://github.com/fora22/CodingTest/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-(JAVA))
 # 이것이 취업을 위한 코딩테스트다
@@ -31,3 +32,4 @@
 [insertion_sort]: https://github.com/fora22/CodingTest/wiki/%EC%82%BD%EC%9E%85-%EC%A0%95%EB%A0%AC(Insertion-Sort)
 [quick_sort]: https://github.com/fora22/CodingTest/wiki/%ED%80%B5-%EC%A0%95%EB%A0%AC(Quick-Sort)
 [count_sort]: https://github.com/fora22/CodingTest/wiki/%EA%B3%84%EC%88%98-%EC%A0%95%EB%A0%AC(Count-Sort)
+[get_min_max_in_cpp]: https://github.com/fora22/CodingTest/wiki/Cpp%EC%97%90%EC%84%9C-%EC%B5%9C%EC%86%9F%EA%B0%92,-%EC%B5%9C%EB%8C%93%EA%B0%92-%EA%B5%AC%ED%95%98%EA%B8%B0
