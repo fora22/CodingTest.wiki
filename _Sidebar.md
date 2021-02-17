@@ -10,6 +10,7 @@
 - [이것이 취업을 위한 코딩 테스트다 정보][codingtest_for_hire]
 
 # 알고리즘(Algorithm)
+- [다이나믹 프로그래밍(Dynamic Programming)](dynamic_programing)
 ## 탐색(Search)
 - [이진 탐색(Binary Search) 및 이진 탐색 트리][binary_search_and_binary_search_tree]
 ## 정렬(Sort)
@@ -17,6 +18,8 @@
 - [삽입 정렬(Insertion Sort)][insertion_sort]
 - [퀵 정렬(Quick Sort)][quick_sort]
 - [계수 정렬(Count Sort)][count_sort]
+
+
 # CodingTest
 - [Home][home]
 
@@ -33,3 +36,4 @@
 [quick_sort]: https://github.com/fora22/CodingTest/wiki/%ED%80%B5-%EC%A0%95%EB%A0%AC(Quick-Sort)
 [count_sort]: https://github.com/fora22/CodingTest/wiki/%EA%B3%84%EC%88%98-%EC%A0%95%EB%A0%AC(Count-Sort)
 [get_min_max_in_cpp]: https://github.com/fora22/CodingTest/wiki/Cpp%EC%97%90%EC%84%9C-%EC%B5%9C%EC%86%9F%EA%B0%92,-%EC%B5%9C%EB%8C%93%EA%B0%92-%EA%B5%AC%ED%95%98%EA%B8%B0
+[dynamic_programing]: https://github.com/fora22/CodingTest/wiki/%EB%8B%A4%EC%9D%B4%EB%82%98%EB%AF%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(Dynamic-Programming)
