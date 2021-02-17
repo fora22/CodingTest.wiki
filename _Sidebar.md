@@ -20,9 +20,6 @@
 - [계수 정렬(Count Sort)][count_sort]
 
 
-# CodingTest
-- [Home][home]
-
 
 [home]: https://github.com/fora22/CodingTest/wiki
 [cpp_make_random_number]: https://github.com/fora22/CodingTest/wiki/C-&-CPP-%EB%82%9C%EC%88%98-%EC%83%9D%EC%84%B1
