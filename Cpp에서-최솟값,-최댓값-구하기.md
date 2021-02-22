@@ -2,7 +2,7 @@
 
 ## Min Data
 ```cpp
-#inclue <algorithm>
+#include <algorithm>
 
 int getMin(vector<int> inputArray) {
 	int minValue = *min_element(inputArray.begin(), inputArray.end());
@@ -12,7 +12,7 @@ int getMin(vector<int> inputArray) {
 ```
 ## Max Data
 ```cpp
-#inclue <algorithm>
+#include <algorithm>
 
 int getMax(vector<int> inputArray) {
 	int maxValue = *max_element(inputArray.begin(), inputArray.end());
@@ -23,7 +23,7 @@ int getMax(vector<int> inputArray) {
 
 ## Min, Max both of all
 ```cpp
-#inclue <algorithm>
+#include <algorithm>
 
 pair<int, int> getMinMax(vector<int> inputArray) {
 	pair<int, int> minMaxData = minmax(inputArray.begin(), inputArray.end());
