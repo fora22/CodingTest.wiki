@@ -52,19 +52,19 @@ vector<string> sliceString(string sLine) {
 vector<int> sliceArrayComposedInt(string sLine) {
 	int previous = 0;
 	int current = 0;
-	vector<int> resultSliceString;
+	vector<int> resultSliceInt;
 
 	current = sLine.find(" ");
 	while (current != string::npos) {
 		string substring = sLine.substr(previous, current - previous);
-		resultSliceString.push_back(stoi(substring));
+		resultSliceInt.push_back(stoi(substring));
 		previous = current + 1;
 		current = sLine.find(" ", previous);
 	}
-	resultSliceString.push_back(stoi(sLine.substr(previous, current - previous)));
+	resultSliceInt.push_back(stoi(sLine.substr(previous, current - previous)));
 	// slice end
 
-	return resultSliceString;
+	return resultSliceInt;
 }
 ```
 data 가 int라면 저장할 vector 도 int형으로 바꾸고 `int subInt`를 선언한다. 그 다음 중간에 `substring` 변수가 문자열을 슬라이싱하면, `stoi()` 함수를 통해(string to int) string 변수를 int 형으로 casting 한다. 이 값을 `subInt`에 저장한 다음 vector에 넣는다. 나머지 과정은 string 과 똑같다.
