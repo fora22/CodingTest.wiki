@@ -5,6 +5,7 @@
 - [C 에서의 문자열 슬라이싱][slice_string_in_c]
 - [C++에서 최솟값, 최댓값 구하기][get_min_max_in_cpp]
 - [C++, Vector 에서 중복값 제거하기][cpp_unique]
+- [C++ 에서 정렬하기][cpp_sort]
 # JAVA
 - [알고리즘(JAVA)](https://github.com/fora22/CodingTest/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-(JAVA))
 # 이것이 취업을 위한 코딩테스트다
@@ -39,3 +40,4 @@
 [dynamic_programing]: https://github.com/fora22/CodingTest/wiki/%EB%8B%A4%EC%9D%B4%EB%82%98%EB%AF%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(Dynamic-Programming)
 [dijkstra_algorithm]: https://github.com/fora22/CodingTest/wiki/%EB%8B%A4%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%9D%BC-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-(Dijkstra-algorithm)
 [cpp_unique]: https://github.com/fora22/CodingTest/wiki/Cpp---Vector-%EC%97%90%EC%84%9C-%EC%A4%91%EB%B3%B5%EA%B0%92-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0
+[cpp_sort]: https://github.com/fora22/CodingTest/wiki/Cpp%EC%97%90%EC%84%9C-Sort
